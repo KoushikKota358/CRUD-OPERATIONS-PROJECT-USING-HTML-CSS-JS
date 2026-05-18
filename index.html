@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD Operations</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+   </head>
+   <body>
+    <div class="container mt-5">
+        <div class="form-box mx-auto p-4 shadow-lg rounded">
+
+            <h3 class="text-center mb-4 fw-bold text-dark">CRUD PROJECT</h3>
+
+
+            <div class="mb-3">
+                <input type="text" id="name" class="form-control input-box" placeholder="Enter Full Name">
+            </div>
+
+            <div class="mb-3">
+                <input type="phone" id="phone" class="form-control input-box" placeholder="Enter Phone Number">
+            </div>
+
+            <div class="mb-3">
+                <input type="email" id="email" class="form-control input-box" placeholder="Enter Email">
+            </div>
+            <div class="mb-3">
+                <input type="date" id="dob" class="form-control input-box" placeholder="Enter dd-mm-yy">
+            </div>
+
+            <div class="mb-3">
+                <input type="text" id="gender" class="form-control input-box" placeholder="Enter Gender">
+
+            </div>
+
+            <div class="mb-3">
+                <input type="text" id="location" class="form-control input-box" placeholder="Enter Location">
+            </div>         
+            <button class="btn btn-primary w-100 save-btn" onclick="saveData()">Save</button>
+        </div>
+
+    
+        <table class="table table-bordered mt-5 table-box shadow">
+            <thead class="table-dark text-center">
+                <tr>
+                    <th>Full Name</th>
+                    <th>Phone</th>
+                    <th>Email</th>
+                    <th>DOB</th>
+                    <th>Gender</th>
+                    <th>Location</th>
+                    <th>Actions</th>
+                    
+                </tr>
+            </thead>
+
+            <tbody id="tableBody" class="text-center bg-white"></tbody>
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
